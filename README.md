@@ -13,6 +13,16 @@
     ← ответ, нарезанный split_message под лимит Telegram
 ```
 
+**Вывод в браузере:**
+
+![Вывод в браузере](pictures/bot_in_browser.png)
+
+
+**Вывод в cmd:**
+
+![Вывод в cmd](pictures/bot_in_cmd.png)
+
+
 ## Быстрый старт
 
 ```
@@ -48,8 +58,7 @@ electiv1488bot/
 │   └── web_search.py            DuckDuckGo + @tool search_web
 ├── knowledge_sources/           14 PDF (вне git)
 ├── chroma_db/                   векторный индекс, 647 чанков (вне git)
-├── myvenv/  .env                окружение и настройки (вне git)
-└── *.orig.py                    копии файлов до правок — сравнение и откат
+└── myvenv/  .env                окружение и настройки (вне git)
 ```
 
 Все настройки бота описаны комментариями прямо в `.env` — в README их не дублирую.
